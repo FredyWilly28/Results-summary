@@ -1,0 +1,247 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face{
+    font-family: 'HankenGrotesk-VariableFont';
+    src:  
+       local('HankenGrotesk-VariableFont'),
+       url('assets/fonts/HankenGrotesk-VariableFont_wght.ttf') format('truetype');
+       font-style: normal;
+       font-weight: 500;
+       font-display: swap;
+}
+
+body{
+    font-family:'HankenGrotesk-VariableFont', sans-serif ;
+    font-size: 18px;
+    background-color: hsl(221, 100%, 96%);
+}
+
+.main-container{
+    max-width: 650px;
+    width: 100%;
+    padding: 2rem;
+    margin: 4rem auto;
+}
+
+.card-container{
+    display: block;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.card-container .card-result{
+    flex: 1;
+    padding: 2rem;
+    background: linear-gradient(
+    to bottom,
+    hsl(252, 100%, 67%),
+    hsl(241, 81%, 54%)
+  );
+    border-radius: 20px;
+    text-align: center;
+}
+
+.card-container .card-result .result{
+    font-size: 1.1rem;
+    text-align: center;
+    text-transform: capitalize;
+    color: hsla(0, 0%, 100%, 0.767);
+    margin-bottom: 1rem;
+}
+
+.card-container .card-result .percentage{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 140px;
+    height: 140px;
+    padding: 0;
+    color: hsl(0, 0%, 100%);
+    font-size: clamp(2rem,5vw,4rem);
+    font-weight: 700;
+    background: linear-gradient(
+    to bottom,
+    hsla(256, 72%, 46%, 1),
+    hsla(241, 72%, 46%, 0)
+    );
+    text-align: center;
+    margin: 0 auto;
+    border-radius: 100%;
+}
+
+.card-container .card-result .percentage span{
+    display: block;
+    font-size: 16px;
+    font-weight: 400;
+    color: hsla(0, 0%, 100%, 0.493);
+}
+
+.card-container .card-result .great{
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-align: center;
+    text-transform: capitalize;
+    color: hsl(0, 0%, 100%);
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.card-container .card-result .description{
+    color: hsl(0, 9%, 83%);
+    text-align: center;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.card-container .card-result .description::first-letter{
+    text-transform: capitalize;
+}
+
+
+/* *****This is the summary section card******** */
+.card-container .card-summary{
+    flex: 1;
+    padding: 2rem;
+    background-color: hsl(0, 0%, 100%);
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.card-container .card-summary .summary{
+    text-transform: capitalize;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.summary-items{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.7rem;
+}
+
+.summary-percentage{
+    display: flex;
+    flex-direction: column;
+    font-size: 1rem;
+    gap: 0.7rem;
+}
+
+.reaction{
+    background-color: hsla(0, 100%, 67%, 0.212);
+    border-radius: 10px;
+}
+
+.reaction p{
+    font-weight: 600;
+}
+
+.reaction p span{
+    color: hsl(224, 30%, 27%);
+    font-weight: 400;
+}
+
+.memory{
+    background-color: hsla(39, 100%, 56%, 0.212);
+    border-radius: 10px;
+}
+
+.memory p{
+    font-weight: 600;
+}
+
+.memory p span{
+    color: hsl(224, 30%, 27%);
+    font-weight: 400;
+}
+
+
+.verbal{
+    background-color: hsl(166, 100%, 37%, 0.212);
+    border-radius: 10px;
+}
+
+.verbal p{
+    font-weight: 600;
+}
+
+.verbal p span{
+    color: hsl(224, 30%, 27%);
+    font-weight: 400;
+}
+
+.visual{
+    background-color: hsla(234, 85%, 45%, 0.103);
+    border-radius: 10px;
+}
+
+.visual p{
+    font-weight: 600;
+}
+
+.visual p span{
+   color: hsl(224, 30%, 27%);
+   font-weight: 400;
+}
+
+.image-reaction, .image-memory, .image-verbal, .image-visual{
+    display: flex;
+    align-items: center;
+    column-gap: 0.5rem;
+    text-transform: capitalize;
+}
+
+.image-reaction p{
+    color: hsl(0, 100%, 67%);
+    font-weight: 400;
+}
+
+.image-memory p{
+    color:  hsl(39, 100%, 56%);
+    font-weight: 400;
+}
+
+.image-verbal p{
+    color: hsl(166, 100%, 37%);
+    font-weight: 400;
+}
+
+.image-visual p{
+    color: hsl(234, 85%, 45%);
+    font-weight: 400;
+}
+
+button{
+    margin-top: 1.5rem;
+    width: 100%;
+    padding: 0.7rem 1rem;
+    background-color: rgba(0, 0, 0, 0.87);
+    color: hsl(0, 0%, 100%);
+    border-radius: 20px;
+    border: none;
+    text-transform: capitalize;
+    transition: background-color 0.5s ease-in-out;
+}
+
+button:hover{
+    background-color: hsl(241, 81%, 54%);
+    cursor: pointer;
+}
+
+/* *************Media query for the responsive****** */
+@media(min-width:768px){
+    .card-container{
+        display: flex;
+    }
+    button{
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+    }
+
+}
